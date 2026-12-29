@@ -30,7 +30,7 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.multicamstudio.app
         PRODUCT_NAME: MultiCamStudio
         INFOPLIST_FILE: MultiCamStudio/Info.plist
-        ASSETCATALOG_COMPILER_APPICON_NAME: ""
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         GENERATE_INFOPLIST_FILE: "NO"
         MARKETING_VERSION: "0.2.0"
         CURRENT_PROJECT_VERSION: "2"

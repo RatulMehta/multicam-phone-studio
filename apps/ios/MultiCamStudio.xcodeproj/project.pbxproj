@@ -15,6 +15,7 @@
 		4F2F553581F37A4B505B98E4 /* ProbeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DA5571471965891E97AFC5F /* ProbeView.swift */; };
 		75B03C55AC3D72CA84BD52EA /* ProbeConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A5E44ADF2F66A05E0435C8 /* ProbeConfig.swift */; };
 		83FBBAAC415868F878DCE403 /* TimingLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63C9F5ACD036FE1F91C680DF /* TimingLogger.swift */; };
+		92C2E6BF33E26F63587741BE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BCFD827A49596AB5D9843D93 /* Assets.xcassets */; };
 		A262DF8E84EF20E327918B81 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6FCAA5C0DB0B1B8346A1516 /* ContentView.swift */; };
 		CEBE2858DCBD6A9A68AB733D /* MultiCamStudioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77FC1A0D544AEF655B7AF746 /* MultiCamStudioApp.swift */; };
 		D6F2C8EB4BEBDD62A1528E48 /* CaptureCore in Frameworks */ = {isa = PBXBuildFile; productRef = 6A5EA10C7BB90F130961C928 /* CaptureCore */; };
@@ -33,6 +34,7 @@
 		8FA25FF6A92689114C01BBA7 /* CaptureCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = CaptureCore; path = ../../packages/CaptureCore; sourceTree = SOURCE_ROOT; };
 		A2DA91833C7F82A9B53506E7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		B6FCAA5C0DB0B1B8346A1516 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BCFD827A49596AB5D9843D93 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		BE993A92EF7391EEE8C832EC /* RealCameraSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealCameraSource.swift; sourceTree = "<group>"; };
 		E8AE3EE9D3189A64CF817B0C /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
 		F1A5E44ADF2F66A05E0435C8 /* ProbeConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProbeConfig.swift; sourceTree = "<group>"; };
@@ -53,6 +55,7 @@
 		16BE426735AD427935F2FE8C /* MultiCamStudio */ = {
 			isa = PBXGroup;
 			children = (
+				BCFD827A49596AB5D9843D93 /* Assets.xcassets */,
 				B6FCAA5C0DB0B1B8346A1516 /* ContentView.swift */,
 				A2DA91833C7F82A9B53506E7 /* Info.plist */,
 				E8AE3EE9D3189A64CF817B0C /* KeychainHelper.swift */,
@@ -102,6 +105,7 @@
 			buildConfigurationList = 21430FC1086CE86900089F39 /* Build configuration list for PBXNativeTarget "MultiCamStudio" */;
 			buildPhases = (
 				28D9D075494462474C44F2C8 /* Sources */,
+				58DCAF4F389461AC556F5072 /* Resources */,
 				341924A0369AAC06E6AB0840 /* Frameworks */,
 			);
 			buildRules = (
@@ -152,6 +156,17 @@
 			);
 		};
 /* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		58DCAF4F389461AC556F5072 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				92C2E6BF33E26F63587741BE /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		28D9D075494462474C44F2C8 /* Sources */ = {
@@ -245,7 +260,7 @@
 		8C4B98BBD55ECE4DCA273EB2 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 2;
 				GENERATE_INFOPLIST_FILE = NO;
@@ -325,7 +340,7 @@
 		DC0123F437C01C617E9BDDC3 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 2;
 				GENERATE_INFOPLIST_FILE = NO;

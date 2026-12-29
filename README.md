@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/icon.png" alt="MultiCam Phone Studio Icon" width="120" style="border-radius: 26px;" />
+</p>
+
 # MultiCam Phone Studio
 
 **Turn the iPhones already in your pocket into a synchronized, multi-camera studio rig—controlled from your Mac with one click (or a cheap Bluetooth shutter button).**
