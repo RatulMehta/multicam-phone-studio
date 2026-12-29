@@ -1,0 +1,37 @@
+[
+  {
+    "name": "missing protocolVersion",
+    "msg": {
+      "messageId": "bad-1",
+      "type": "HELLO",
+      "deviceId": "cam-1"
+    }
+  },
+  {
+    "name": "unknown message type",
+    "msg": {
+      "protocolVersion": "1.0",
+      "messageId": "bad-2",
+      "type": "DELETE_EVERYTHING",
+      "deviceId": "cam-1"
+    }
+  },
+  {
+    "name": "incompatible major version",
+    "msg": {
+      "protocolVersion": "2.0",
+      "messageId": "bad-3",
+      "type": "HELLO",
+      "deviceId": "cam-1"
+    }
+  },
+  {
+    "name": "empty deviceId",
+    "msg": {
+      "protocolVersion": "1.0",
+      "messageId": "bad-4",
+      "type": "HEARTBEAT",
+      "deviceId": ""
+    }
+  }
+]

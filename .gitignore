@@ -1,0 +1,61 @@
+# MultiCam Studio — ignore generated files, test artifacts, recordings, and secrets
+node_modules/
+dist/
+build/
+.build/
+DerivedData/
+*.xcarchive
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.mobileprovision
+*.p12
+*.cer
+*.key
+*.pem
+.env
+.env.*
+*.local
+.DS_Store
+
+# Recordings and test evidence
+test-results/
+recordings/
+*.mov
+*.mp4
+*.mkv
+*.wav
+*.m4a
+
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+
+# SQLite
+*.db
+*.db-wal
+*.db-shm
+
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+
+# Local build caches, native binaries, and signing config
+DerivedData*/
+apps/ios/Signing.xcconfig
+apps/coordinator/native/mac_audio_recorder
+apps/coordinator/native/ab_shutter_listener
+
+# Personal screenshots, clips, and internal working notes
+Screenshot *.png
+Screen Recording *.mov
+IMG_*.MOV
+IMG_*.mov
+AGENTS.md
+PLAN.md
+BUILD_STATUS.md
+sidebar-console-spec.md
+docs/DEVICE_TEST_MATRIX.md
+docs/STAGE5_CHECKLIST.md

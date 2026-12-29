@@ -1,0 +1,45 @@
+[
+  {
+    "protocolVersion": "1.0",
+    "messageId": "ex-hello-1",
+    "type": "HELLO",
+    "deviceId": "cam-sim-1",
+    "payload": {
+      "name": "SIM-A",
+      "isSimulated": true,
+      "appVersion": "0.1.0",
+      "bootId": "boot-abc"
+    }
+  },
+  {
+    "protocolVersion": "1.0",
+    "messageId": "ex-start-1",
+    "type": "START_AT",
+    "deviceId": "cam-sim-1",
+    "takeId": "take-2026-12-25-001",
+    "seq": 3,
+    "payload": {
+      "macStartTimeNs": "1234567890000",
+      "validForSec": 30,
+      "plannedMinutes": 45,
+      "bitrateMbps": 12
+    }
+  },
+  {
+    "protocolVersion": "1.0",
+    "messageId": "ex-unknown-field-1",
+    "type": "HEARTBEAT",
+    "deviceId": "cam-sim-1",
+    "futureExtraField": "ignored-safely",
+    "payload": {
+      "ts": 100
+    }
+  },
+  {
+    "protocolVersion": "1.2",
+    "messageId": "ex-minor-bump-1",
+    "type": "ACK",
+    "deviceId": "cam-sim-1",
+    "inReplyTo": "ex-start-1"
+  }
+]

@@ -1,0 +1,10 @@
+// Copy this file to Signing.xcconfig and enter your Apple Developer Team ID.
+// (Signing.xcconfig is gitignored so your Team ID is never committed.)
+//
+// Find your Team ID in Xcode -> Settings -> Accounts -> Manage Certificates,
+// or on https://developer.apple.com/account under Membership Details.
+// A free personal Apple ID works (re-sign every 7 days) or a paid developer account (1 year).
+
+DEVELOPMENT_TEAM =
+// Optional: change the bundle identifier prefix to something unique to you:
+// PRODUCT_BUNDLE_IDENTIFIER = com.yourname.multicamstudio

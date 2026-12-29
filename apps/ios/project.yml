@@ -1,0 +1,67 @@
+name: MultiCamStudio
+options:
+  bundleIdPrefix: com.multicamstudio
+  deploymentTarget:
+    iOS: "15.0"
+  xcodeVersion: "16.4"
+  createIntermediateGroups: true
+packages:
+  CaptureCore:
+    path: ../../packages/CaptureCore
+settings:
+  base:
+    # Set your Apple Developer Team ID in Xcode or apps/ios/Signing.xcconfig
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_VERSION: "5.10"
+    TARGETED_DEVICE_FAMILY: "1"
+    IPHONEOS_DEPLOYMENT_TARGET: "15.0"
+    ENABLE_USER_SCRIPT_SANDBOXING: "NO"
+targets:
+  MultiCamStudio:
+    type: application
+    platform: iOS
+    sources:
+      - path: MultiCamStudio
+    dependencies:
+      - package: CaptureCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.multicamstudio.app
+        PRODUCT_NAME: MultiCamStudio
+        INFOPLIST_FILE: MultiCamStudio/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: ""
+        GENERATE_INFOPLIST_FILE: "NO"
+        MARKETING_VERSION: "0.2.0"
+        CURRENT_PROJECT_VERSION: "2"
+    info:
+      path: MultiCamStudio/Info.plist
+      properties:
+        CFBundleDisplayName: MultiCam Studio
+        CFBundleIdentifier: $(PRODUCT_BUNDLE_IDENTIFIER)
+        CFBundleName: $(PRODUCT_NAME)
+        CFBundlePackageType: APPL
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSRequiresIPhoneOS: true
+        NSCameraUsageDescription: MultiCam Studio records synchronized 1080p30 video for multi-camera shoots.
+        NSMicrophoneUsageDescription: MultiCam Studio records uncompressed 48 kHz mono audio for precise synchronization.
+        NSLocalNetworkUsageDescription: MultiCam Studio connects to your Mac on the local Wi-Fi network to synchronize recording and transfer files.
+        NSBonjourServices:
+          - _multicam._tcp
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        UIRequiresFullScreen: true
+        UILaunchScreen: {}
+        CFBundleURLTypes:
+          - CFBundleURLName: com.multicamstudio.app
+            CFBundleURLSchemes:
+              - multicamstudio
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+    scheme:
+      testTargets: []

@@ -1,0 +1,383 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		021E36C45FDC10C1EDB4D9D9 /* StudioViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E3E0BAF8B51BBEF05EFA8B9 /* StudioViewModel.swift */; };
+		13532E28A30570D202C7CDA6 /* RealCameraSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE993A92EF7391EEE8C832EC /* RealCameraSource.swift */; };
+		19BF53183A4DD510B3FA3D45 /* NetworkReachabilityTester.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34D81A85BFD424BEAC660D6E /* NetworkReachabilityTester.swift */; };
+		407A1D935B80B6FD4F7F0533 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8AE3EE9D3189A64CF817B0C /* KeychainHelper.swift */; };
+		47035D5FF4252E8E7A2DC1F9 /* QRScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E5B57D0E33302D061EA2A06 /* QRScannerView.swift */; };
+		4F2F553581F37A4B505B98E4 /* ProbeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DA5571471965891E97AFC5F /* ProbeView.swift */; };
+		75B03C55AC3D72CA84BD52EA /* ProbeConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A5E44ADF2F66A05E0435C8 /* ProbeConfig.swift */; };
+		83FBBAAC415868F878DCE403 /* TimingLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63C9F5ACD036FE1F91C680DF /* TimingLogger.swift */; };
+		A262DF8E84EF20E327918B81 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6FCAA5C0DB0B1B8346A1516 /* ContentView.swift */; };
+		CEBE2858DCBD6A9A68AB733D /* MultiCamStudioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77FC1A0D544AEF655B7AF746 /* MultiCamStudioApp.swift */; };
+		D6F2C8EB4BEBDD62A1528E48 /* CaptureCore in Frameworks */ = {isa = PBXBuildFile; productRef = 6A5EA10C7BB90F130961C928 /* CaptureCore */; };
+		FF1CE937781DC03209319EEF /* ProbeRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30CE45FC1D9174C444684160 /* ProbeRecorder.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0E3E0BAF8B51BBEF05EFA8B9 /* StudioViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioViewModel.swift; sourceTree = "<group>"; };
+		30CE45FC1D9174C444684160 /* ProbeRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProbeRecorder.swift; sourceTree = "<group>"; };
+		34D81A85BFD424BEAC660D6E /* NetworkReachabilityTester.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkReachabilityTester.swift; sourceTree = "<group>"; };
+		5DA5571471965891E97AFC5F /* ProbeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProbeView.swift; sourceTree = "<group>"; };
+		63C9F5ACD036FE1F91C680DF /* TimingLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimingLogger.swift; sourceTree = "<group>"; };
+		67ACFFAD0B9A15BE4807DA90 /* MultiCamStudio.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MultiCamStudio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		77FC1A0D544AEF655B7AF746 /* MultiCamStudioApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultiCamStudioApp.swift; sourceTree = "<group>"; };
+		7E5B57D0E33302D061EA2A06 /* QRScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRScannerView.swift; sourceTree = "<group>"; };
+		8FA25FF6A92689114C01BBA7 /* CaptureCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = CaptureCore; path = ../../packages/CaptureCore; sourceTree = SOURCE_ROOT; };
+		A2DA91833C7F82A9B53506E7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		B6FCAA5C0DB0B1B8346A1516 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BE993A92EF7391EEE8C832EC /* RealCameraSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealCameraSource.swift; sourceTree = "<group>"; };
+		E8AE3EE9D3189A64CF817B0C /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		F1A5E44ADF2F66A05E0435C8 /* ProbeConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProbeConfig.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		341924A0369AAC06E6AB0840 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D6F2C8EB4BEBDD62A1528E48 /* CaptureCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		16BE426735AD427935F2FE8C /* MultiCamStudio */ = {
+			isa = PBXGroup;
+			children = (
+				B6FCAA5C0DB0B1B8346A1516 /* ContentView.swift */,
+				A2DA91833C7F82A9B53506E7 /* Info.plist */,
+				E8AE3EE9D3189A64CF817B0C /* KeychainHelper.swift */,
+				77FC1A0D544AEF655B7AF746 /* MultiCamStudioApp.swift */,
+				34D81A85BFD424BEAC660D6E /* NetworkReachabilityTester.swift */,
+				F1A5E44ADF2F66A05E0435C8 /* ProbeConfig.swift */,
+				30CE45FC1D9174C444684160 /* ProbeRecorder.swift */,
+				5DA5571471965891E97AFC5F /* ProbeView.swift */,
+				7E5B57D0E33302D061EA2A06 /* QRScannerView.swift */,
+				BE993A92EF7391EEE8C832EC /* RealCameraSource.swift */,
+				0E3E0BAF8B51BBEF05EFA8B9 /* StudioViewModel.swift */,
+				63C9F5ACD036FE1F91C680DF /* TimingLogger.swift */,
+			);
+			path = MultiCamStudio;
+			sourceTree = "<group>";
+		};
+		3F52E9E81C8364D76D13EE7F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				67ACFFAD0B9A15BE4807DA90 /* MultiCamStudio.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		454D4A5477376581CA5C5442 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				8FA25FF6A92689114C01BBA7 /* CaptureCore */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		F663C4A8BE3DD50CF9BF9B1E = {
+			isa = PBXGroup;
+			children = (
+				16BE426735AD427935F2FE8C /* MultiCamStudio */,
+				454D4A5477376581CA5C5442 /* Packages */,
+				3F52E9E81C8364D76D13EE7F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C75AE7621F9DA84D85D8B1E1 /* MultiCamStudio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 21430FC1086CE86900089F39 /* Build configuration list for PBXNativeTarget "MultiCamStudio" */;
+			buildPhases = (
+				28D9D075494462474C44F2C8 /* Sources */,
+				341924A0369AAC06E6AB0840 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MultiCamStudio;
+			packageProductDependencies = (
+				6A5EA10C7BB90F130961C928 /* CaptureCore */,
+			);
+			productName = MultiCamStudio;
+			productReference = 67ACFFAD0B9A15BE4807DA90 /* MultiCamStudio.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		992234FBCD8F7C097074C52D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					C75AE7621F9DA84D85D8B1E1 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 858FF7BFAB4B5B44676EA7B7 /* Build configuration list for PBXProject "MultiCamStudio" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F663C4A8BE3DD50CF9BF9B1E;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				397686F4EC3E2B2221B8645B /* XCLocalSwiftPackageReference "../../packages/CaptureCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3F52E9E81C8364D76D13EE7F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C75AE7621F9DA84D85D8B1E1 /* MultiCamStudio */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		28D9D075494462474C44F2C8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A262DF8E84EF20E327918B81 /* ContentView.swift in Sources */,
+				407A1D935B80B6FD4F7F0533 /* KeychainHelper.swift in Sources */,
+				CEBE2858DCBD6A9A68AB733D /* MultiCamStudioApp.swift in Sources */,
+				19BF53183A4DD510B3FA3D45 /* NetworkReachabilityTester.swift in Sources */,
+				75B03C55AC3D72CA84BD52EA /* ProbeConfig.swift in Sources */,
+				FF1CE937781DC03209319EEF /* ProbeRecorder.swift in Sources */,
+				4F2F553581F37A4B505B98E4 /* ProbeView.swift in Sources */,
+				47035D5FF4252E8E7A2DC1F9 /* QRScannerView.swift in Sources */,
+				13532E28A30570D202C7CDA6 /* RealCameraSource.swift in Sources */,
+				021E36C45FDC10C1EDB4D9D9 /* StudioViewModel.swift in Sources */,
+				83FBBAAC415868F878DCE403 /* TimingLogger.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		8216D9F3E39E279A09E84380 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.10;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		8C4B98BBD55ECE4DCA273EB2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MultiCamStudio/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.multicamstudio.app;
+				PRODUCT_NAME = MultiCamStudio;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9CF742C1B6DE2180BC5DF1A4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.10;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		DC0123F437C01C617E9BDDC3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MultiCamStudio/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.multicamstudio.app;
+				PRODUCT_NAME = MultiCamStudio;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		21430FC1086CE86900089F39 /* Build configuration list for PBXNativeTarget "MultiCamStudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC0123F437C01C617E9BDDC3 /* Debug */,
+				8C4B98BBD55ECE4DCA273EB2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		858FF7BFAB4B5B44676EA7B7 /* Build configuration list for PBXProject "MultiCamStudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8216D9F3E39E279A09E84380 /* Debug */,
+				9CF742C1B6DE2180BC5DF1A4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		397686F4EC3E2B2221B8645B /* XCLocalSwiftPackageReference "../../packages/CaptureCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../packages/CaptureCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6A5EA10C7BB90F130961C928 /* CaptureCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CaptureCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 992234FBCD8F7C097074C52D /* Project object */;
+}

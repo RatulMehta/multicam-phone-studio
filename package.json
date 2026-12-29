@@ -1,0 +1,25 @@
+{
+  "name": "multicam-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "workspaces": [
+    "packages/protocol",
+    "packages/phone-sim",
+    "apps/coordinator",
+    "apps/dashboard"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=@multicam/protocol && npm run build --workspace=@multicam/coordinator && npm run build --workspace=@multicam/phone-sim && npm run build --workspace=@multicam/dashboard",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm test --workspace=@multicam/protocol && npm test --workspace=@multicam/coordinator && npm test --workspace=@multicam/phone-sim && npm run test:sync",
+    "test:protocol": "npm test --workspace=@multicam/protocol",
+    "test:coordinator": "npm test --workspace=@multicam/coordinator",
+    "test:sim": "npm test --workspace=@multicam/phone-sim",
+    "test:sync": "cd packages/sync-engine && .venv/bin/pytest -v",
+    "start": "npm run start --workspace=@multicam/coordinator"
+  }
+}

@@ -1,0 +1,90 @@
+#!/bin/sh
+set -eu
+
+SCRIPT_DIR="$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)"
+export DEVELOPER_DIR="${DEVELOPER_DIR:-/Applications/Xcode.app/Contents/Developer}"
+if [ -d "/opt/homebrew/opt/node@24/bin" ]; then
+  export PATH="/opt/homebrew/opt/node@24/bin:$PATH"
+fi
+
+if [ $# -eq 0 ]; then
+  echo "Usage: ./mcs <command> [args]"
+  echo "Commands: setup, start, doctor, test"
+  exit 1
+fi
+
+CMD="$1"
+shift
+
+case "$CMD" in
+  setup)
+    echo "==> Checking prerequisites..."
+    missing=0
+    for tool in node npm swiftc ffmpeg python3; do
+      if ! command -v "$tool" >/dev/null 2>&1; then
+        echo "  [MISSING] $tool"
+        missing=1
+      else
+        echo "  [OK]      $tool"
+      fi
+    done
+    if [ "$missing" -ne 0 ]; then
+      echo ""
+      echo "Please install the missing tools above (e.g. via Homebrew: brew install node ffmpeg) and Xcode Command Line Tools (xcode-select --install), then re-run ./mcs setup."
+      exit 1
+    fi
+
+    echo ""
+    echo "==> Installing npm dependencies..."
+    npm install --prefix "$SCRIPT_DIR"
+
+    echo ""
+    echo "==> Building workspaces (protocol, coordinator, phone-sim, dashboard)..."
+    npm run build --prefix "$SCRIPT_DIR"
+
+    echo ""
+    echo "==> Compiling native macOS helpers..."
+    swiftc -O "$SCRIPT_DIR/apps/coordinator/native/mac_audio_recorder.swift" -o "$SCRIPT_DIR/apps/coordinator/native/mac_audio_recorder"
+    echo "  [OK] mac_audio_recorder"
+    if [ -f "$SCRIPT_DIR/apps/coordinator/native/ab_shutter_listener.swift" ]; then
+      swiftc -O "$SCRIPT_DIR/apps/coordinator/native/ab_shutter_listener.swift" -o "$SCRIPT_DIR/apps/coordinator/native/ab_shutter_listener"
+      echo "  [OK] ab_shutter_listener"
+    fi
+
+    if [ ! -f "$SCRIPT_DIR/apps/ios/Signing.xcconfig" ] && [ -f "$SCRIPT_DIR/apps/ios/Signing.xcconfig.example" ]; then
+      cp "$SCRIPT_DIR/apps/ios/Signing.xcconfig.example" "$SCRIPT_DIR/apps/ios/Signing.xcconfig"
+      echo ""
+      echo "==> Created apps/ios/Signing.xcconfig from template (add your Apple Team ID there or in Xcode before deploying to iPhones)."
+    fi
+
+    echo ""
+    echo "==> Running environment check (./mcs doctor)..."
+    /usr/bin/python3 "$SCRIPT_DIR/tools/doctor.py" || true
+
+    echo ""
+    echo "Setup complete! Start MultiCam Studio with: ./mcs start"
+    ;;
+  doctor)
+    exec /usr/bin/python3 "$SCRIPT_DIR/tools/doctor.py" "$@"
+    ;;
+  start)
+    exec npm run start --prefix "$SCRIPT_DIR"
+    ;;
+  test)
+    exec npm test --prefix "$SCRIPT_DIR"
+    ;;
+  -h|--help|help)
+    echo "Usage: ./mcs <command> [args]"
+    echo ""
+    echo "Commands:"
+    echo "  setup             Install dependencies, build all apps, compile native macOS helpers, and run doctor"
+    echo "  start             Start the coordinator server and web dashboard (http://localhost:8420)"
+    echo "  doctor [flags]    Check macOS prerequisites, Xcode, ffmpeg, network, and disk (--preflight, --json)"
+    echo "  test              Run automated tests across protocol, coordinator, phone-sim, and sync-engine"
+    exit 0
+    ;;
+  *)
+    echo "Unknown command: $CMD (run './mcs help' for available commands)" >&2
+    exit 1
+    ;;
+esac

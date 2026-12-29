@@ -1,0 +1,18 @@
+[project]
+name = "multicam-sync-engine"
+version = "0.1.0"
+description = "MultiCam Studio chirp-slate sync engine, time-map drift resampler, and honest verifier."
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.14",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

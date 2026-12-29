@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://multicam-studio.local/schemas/message.schema.json",
+  "title": "MultiCam Studio Protocol Message",
+  "description": "Single source of truth for all messages between Coordinator and Phones (PLAN.md Section 4).",
+  "type": "object",
+  "required": ["protocolVersion", "messageId", "type", "deviceId"],
+  "properties": {
+    "protocolVersion": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+$",
+      "description": "Semver major.minor. Different major version is refused."
+    },
+    "messageId": { "type": "string", "minLength": 1 },
+    "type": {
+      "type": "string",
+      "enum": [
+        "HELLO",
+        "CAPABILITIES",
+        "STATE_SNAPSHOT",
+        "HEARTBEAT",
+        "CLOCK_PING",
+        "CLOCK_PONG",
+        "PREPARE",
+        "READY",
+        "NOT_READY",
+        "ARM",
+        "START_AT",
+        "STARTED",
+        "HEALTH",
+        "SLATE",
+        "STOP_AT",
+        "FINALIZED",
+        "INTERRUPTED",
+        "FAILED",
+        "UPLOAD_ALLOWED",
+        "VERIFIED",
+        "ABORT",
+        "IDENTIFY",
+        "SET_CAMERA",
+        "PREVIEW_START",
+        "PREVIEW_STOP",
+        "WATCH",
+        "MOTION_DETECTED",
+        "ACK"
+      ]
+    },
+    "deviceId": { "type": "string", "minLength": 1 },
+    "takeId": { "type": "string", "minLength": 1 },
+    "inReplyTo": { "type": "string", "minLength": 1 },
+    "seq": { "type": "integer", "minimum": 0 },
+    "payload": { "type": "object" }
+  },
+  "additionalProperties": true
+}
