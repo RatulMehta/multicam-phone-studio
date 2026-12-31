@@ -227,6 +227,17 @@ export default function App() {
 
   // Initial state & WebSocket
   useEffect(() => {
+    const onBeforeUnload = (e: BeforeUnloadEvent) => {
+      if (state?.activeSession) {
+        e.preventDefault();
+        e.returnValue = '';
+      }
+    };
+    window.addEventListener('beforeunload', onBeforeUnload);
+    return () => window.removeEventListener('beforeunload', onBeforeUnload);
+  }, [state?.activeSession]);
+
+  useEffect(() => {
     fetch('/api/state')
       .then((r) => r.json())
       .then((data: AppState) => {

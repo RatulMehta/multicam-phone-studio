@@ -187,7 +187,7 @@ export async function stitchSegmentsLossless(
   outputFilename = 'full.mov',
   options: { cleanupSegments?: boolean } = {},
 ): Promise<StitchResult | { ok: false; error: string }> {
-  const cleanupSegments = options.cleanupSegments !== false;
+  const cleanupSegments = options.cleanupSegments === true;
   const safeOut = sanitizeId(outputFilename, 'outputFilename');
   const entries = fs.readdirSync(dir).filter((f) => isSegmentFilename(f)).sort();
   if (entries.length === 0) {
