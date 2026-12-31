@@ -13,6 +13,14 @@ No capture cards. No HDMI cables. No cloud subscriptions. Every phone records fu
 
 ---
 
+## Demo & Intro
+
+[![MultiCam Studio Demo Preview](docs/demo-preview.gif)](docs/demo.mp4)
+
+[Watch the full MultiCam Studio intro video (720p MP4)](docs/demo.mp4)
+
+---
+
 ## Why MultiCam Studio?
 
 Recording a multi-angle podcast, tutorial, or interview with multiple phones is normally a headache: you hit record on each phone separately, lose track of which phone stopped or overheated, hunt through iCloud/AirDrop afterward, and deal with audio pops from flaky capture pipelines.
